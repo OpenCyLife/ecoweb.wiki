@@ -5,3 +5,6 @@
 
 ## Autres documentation utiles
 [[EcoWeb en général]]
+
+[[Pourquoi EcoWeb et la génération statique de Site ?]]
+
