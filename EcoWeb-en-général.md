@@ -33,5 +33,20 @@ EcoWeb propose une version légèrement modifiée du site par défaut de JBake.
 Le fichier peut être créé n'importe où dans le dossier __content__ (ou ses sous-dossiers).
 Le fichier sera créer comme une page s'il possède en entête : ``type=page``.
 Pensez à bien choisir l'extension en fonction du contenu de votre fichier (.html pour un fichier HTML, .md pour un fichier MarkDown,....)
+
 Ajoutez le lien vers le la page généré dans les pages ou vous voulez faire un lien vers cette nouvelle page. Pour connaitre l'emplacement du fichier HTML qui va être créé cela est très simple c'est l'emplacement du fichier à partir du dossier __content__ (non inclut) avec l’extension de votre fichier remplacé par ".html".
-Vous pouvez aussi modifier le fichier template/menu.ftl pour ajouter un "li" pour faire un lien vers votre nouvelle page à partir du menu
+Vous pouvez aussi modifier le fichier template/menu.ftl pour ajouter un "li" pour faire un lien vers votre nouvelle page à partir du menu.
+
+## Livre le site Web
+Une fois que vous avez ajouté vos contenus, vos images,.. il est temps de déployer le site sur un serveur Web.
+La première étape est de livrer le site. La commande ``Jbake -b`` (ainsi que ``JBake -s``) va produire un site web à partir des __content__ mélangé avec les __template__. Le résultat produit se trouvera dans le dossier **output**.
+
+Lors de vos modification il va arrivez que vous créiez un contenu, puis changiez d'avis (ou renommiez le fichier), cependant les commande ``jbake`` ne supprime pas les "anciens fichiers". Pour avoir un livrable bien propre il est recommande de  : 
+
+1. supprimer ce qu'il y a à l'intérieur du dossier "jBakeSite/output"
+2. lancer une commande ``jbake -b -s`` (-b : prépare le site, -s lance le mode serveur)
+3. Vérifier que votre site corespond bien a ce que vous vouliez.
+
+Si tout est OK, alors vous pouvez déposer sur votre serveur Web le contenu (ce qu'il y a à l'intérieur) du dossier **jBakeSite/output**.
+
+Il vous faudra peut-être ré-démarrer votre serveur web pour que les modification soient prise en compte.
