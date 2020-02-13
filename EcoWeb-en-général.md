@@ -37,15 +37,15 @@ Pensez à bien choisir l'extension en fonction du contenu de votre fichier (.htm
 Ajoutez le lien vers le la page généré dans les pages ou vous voulez faire un lien vers cette nouvelle page. Pour connaitre l'emplacement du fichier HTML qui va être créé cela est très simple c'est l'emplacement du fichier à partir du dossier __content__ (non inclut) avec l’extension de votre fichier remplacé par ".html".
 Vous pouvez aussi modifier le fichier template/menu.ftl pour ajouter un "li" pour faire un lien vers votre nouvelle page à partir du menu.
 
-## Livre le site Web
+## Livrer le site Web
 Une fois que vous avez ajouté vos contenus, vos images,.. il est temps de déployer le site sur un serveur Web.
 La première étape est de livrer le site. La commande ``Jbake -b`` (ainsi que ``JBake -s``) va produire un site web à partir des __content__ mélangé avec les __template__. Le résultat produit se trouvera dans le dossier **output**.
 
-Lors de vos modification il va arrivez que vous créiez un contenu, puis changiez d'avis (ou renommiez le fichier), cependant les commande ``jbake`` ne supprime pas les "anciens fichiers". Pour avoir un livrable bien propre il est recommande de  : 
+Lors de vos modifications il va arrivez que vous créiez un contenu, puis changiez d'avis (ou renommiez le fichier), cependant les commande ``jbake ...`` ne suppriment pas les "anciens fichiers". Pour avoir un livrable bien propre il est recommandé de : 
 
-1. supprimer ce qu'il y a à l'intérieur du dossier "jBakeSite/output"
+1. supprimer ce qu'il y a à l'intérieur du dossier __jBakeSite/output__
 2. lancer une commande ``jbake -b -s`` (-b : prépare le site, -s lance le mode serveur)
-3. Vérifier que votre site corespond bien a ce que vous vouliez.
+3. Vérifier que votre site correspond bien à ce que vous vouliez.
 
 Si tout est OK, alors vous pouvez déposer sur votre serveur Web le contenu (ce qu'il y a à l'intérieur) du dossier **jBakeSite/output**.
 
